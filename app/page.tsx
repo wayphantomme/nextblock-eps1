@@ -3,37 +3,37 @@ const products = [
     name: "Buket Mawar Merah",
     price: "Rp 150.000",
     desc: "Buket mawar merah segar, cocok untuk hadiah romantis",
-    img: "https://source.unsplash.com/400x300/?red-roses,bouquet",
+    img: "https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=400&h=300&fit=crop",
   },
   {
     name: "Rangkaian Bunga Meja",
     price: "Rp 200.000",
     desc: "Percantik meja dengan rangkaian bunga warna-warni",
-    img: "https://source.unsplash.com/400x300/?table-flowers,arrangement",
+    img: "https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=400&h=300&fit=crop",
   },
   {
     name: "Bunga Papan Duka",
     price: "Rp 500.000",
     desc: "Ungkapkan belasungkawa dengan rangkaian bunga papan",
-    img: "https://source.unsplash.com/400x300/?white-flowers,condolence",
+    img: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=400&h=300&fit=crop",
   },
   {
     name: "Bunga Papan Selamat",
     price: "Rp 450.000",
     desc: "Rayakan pencapaian dengan bunga papan penuh warna",
-    img: "https://source.unsplash.com/400x300/?colorful-flowers,celebration",
+    img: "https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=400&h=300&fit=crop",
   },
   {
     name: "Karangan Bunga Wisuda",
     price: "Rp 300.000",
     desc: "Karangan bunga spesial untuk wisudawan/wisudawati",
-    img: "https://source.unsplash.com/400x300/?graduation-flowers,bouquet",
+    img: "https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=400&h=300&fit=crop",
   },
   {
     name: "Dekorasi Pernikahan",
     price: "mulai Rp 2.000.000",
     desc: "Wujudkan pernikahan impian dengan dekorasi bunga indah",
-    img: "https://source.unsplash.com/400x300/?wedding-flowers,decoration",
+    img: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=400&h=300&fit=crop",
   },
 ];
 
@@ -61,7 +61,7 @@ export default function Home() {
         style={{ minHeight: "100svh" }}
       >
         <img
-          src="https://source.unsplash.com/1600x900/?flowers,floral,garden"
+          src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=1600&h=900&fit=crop"
           alt="Bunga segar Bunga Nusantara"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -189,7 +189,7 @@ export default function Home() {
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className="rounded-2xl overflow-hidden" style={{ boxShadow: "0 8px 32px rgba(201,75,106,0.15)" }}>
             <img
-              src="https://source.unsplash.com/600x500/?flower-shop,florist"
+              src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=600&h=500&fit=crop"
               alt="Toko Bunga Nusantara"
               className="w-full object-cover"
               style={{ height: "380px" }}
